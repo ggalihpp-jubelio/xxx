@@ -1,0 +1,14 @@
+html,
+body {
+  background: #eef0f4;
+}
+#root {
+  min-height: 100vh;
+}
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+button {
+  font: inherit;
+}

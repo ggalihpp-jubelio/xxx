@@ -1,0 +1,80 @@
+:root {
+  /* ---- Base palette ---- */
+  --purple-500: #7132f5; /* Kraken Purple — primary brand */
+  --purple-600: #5741d8; /* Purple Dark — borders, outlined variants */
+  --purple-700: #5b1ecf; /* Purple Deep */
+  --purple-subtle: rgba(133, 91, 251, 0.16);
+
+  --gray-900: #101114; /* Near Black — primary text */
+  --gray-600: #686b82; /* Cool Gray — primary neutral */
+  --gray-400: #9497a9; /* Silver Blue — secondary text, muted */
+  --gray-200: #dedee5; /* Border Gray */
+  --gray-100: rgba(148, 151, 169, 0.08);
+  --gray-150: rgba(104, 107, 130, 0.12);
+
+  --white: #ffffff;
+
+  --green-500: #149e61;
+  --green-700: #026b3f;
+  --green-subtle: rgba(20, 158, 97, 0.16);
+
+  /* ---- Semantic aliases ---- */
+  --brand-primary: var(--purple-500);
+  --brand-primary-border: var(--purple-600);
+  --brand-primary-deep: var(--purple-700);
+  --brand-primary-subtle: var(--purple-subtle);
+
+  --text-primary: var(--gray-900);
+  --text-secondary: var(--gray-600);
+  --text-muted: var(--gray-400);
+  --text-on-brand: var(--white);
+  --text-success: var(--green-700);
+  --text-neutral-badge: #484b5e;
+
+  --surface-page: var(--white);
+  --surface-card: var(--white);
+  --surface-secondary: var(--gray-100);
+  --surface-success: var(--green-subtle);
+  --surface-neutral-badge: var(--gray-150);
+
+  --border-default: var(--gray-200);
+  --border-muted: rgba(104, 107, 130, 0.24);
+
+  --link-color: var(--brand-primary);
+
+  /* ---- Fonts ---- */
+  --font-display: "IBM Plex Sans", Helvetica, Arial, sans-serif;
+  --font-body: "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* ---- Spacing scale ---- */
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-5: 5px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-13: 13px;
+  --space-15: 15px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-25: 25px;
+
+  /* ---- Radius scale ---- */
+  --radius-3: 3px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-full: 9999px;
+  --radius-circle: 50%;
+
+  /* ---- Shadows ---- */
+  --shadow-subtle: rgba(0, 0, 0, 0.03) 0px 4px 24px;
+  --shadow-micro: rgba(16, 24, 40, 0.04) 0px 1px 4px;
+}
